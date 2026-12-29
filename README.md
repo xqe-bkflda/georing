@@ -37,7 +37,11 @@ bash build_apk.sh
 
 输出 `/sdcard/Download/DSH-Go/圆心-位置圈定-v1.5.apk` 与 `build/圆心.apk`。
 
-### 2. 独立网页版（HTML）
+### 2. Windows x64 桌面版（免安装）
+
+下载 [georing-win32-x64-v1.5.0.zip](https://github.com/xqe-bkflda/georing/releases/download/v1.5.0/georing-win32-x64-v1.5.0.zip)（约 113 MB），解压后双击 `dist\georing.exe`。主进程直连百度 POI 与高德瓦片，无需代理、无需 Node.js。详见 [desktop/README.md](desktop/README.md)。
+
+### 3. 独立网页版（HTML）
 
 `web/index.html` 是单文件网页版，完全复用 App 的求解、热力图、地图与导出逻辑，去掉了 Android 桥。浏览器直接打开可用「手动加坐标 / 图上点 / 批量文本」，高德底图与地址反查可直连；百度地名搜索因跨域限制需要本地代理：
 
@@ -72,6 +76,9 @@ app/                 Android 原生壳 + WebView 资源
   AndroidManifest.xml
   src/com/yg/georing/  MainActivity / Net / LocalShareProvider
   assets/index.html    核心单页应用（求解、地图、UI、导出）
+desktop/             Windows x64 桌面版（Electron 35.7.5）
+  main.js / preload.js / app/index.html
+  build_win.sh        一键打包脚本
 web/
   index.html           独立网页版（去掉 Android 桥，改用真实瓦片 + 同源代理）
   proxy.py             零依赖本地转发代理

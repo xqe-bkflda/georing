@@ -1,0 +1,11 @@
+{
+  "name": "georing-desktop",
+  "version": "1.5.0",
+  "description": "圆心 · 位置圈定 Windows x64 桌面版",
+  "main": "main.js",
+  "author": "xqe-bkflda",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "35.7.5"
+  }
+}
