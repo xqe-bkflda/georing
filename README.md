@@ -23,7 +23,7 @@
 
 ### 1. Android App（推荐，功能完整）
 
-下载 [Releases 里的 APK](../../releases)，安装即可。
+下载 [圆心-位置圈定-v1.5.apk](releases/圆心-位置圈定-v1.5.apk)（284 KB，versionCode 6），或到 [Releases](../../releases/tag/v1.5.0) 查看更新记录，安装即可。
 
 - 地名联网搜索走 Java 桥，不受浏览器跨域限制，国内 POI 命中率最高。
 - 高德真实底图瓦片本地缓存，支持双指缩放、图上点放圆心、导出高清结果图、系统分享。
