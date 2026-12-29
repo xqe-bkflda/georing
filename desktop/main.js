@@ -5,6 +5,12 @@ const https = require('https');
 const http = require('http');
 const zlib = require('zlib');
 
+app.commandLine.appendSwitch('disable-gpu');
+app.commandLine.appendSwitch('disable-gpu-compositing');
+app.commandLine.appendSwitch('use-gl', 'swiftshader');
+app.commandLine.appendSwitch('enable-unsafe-swiftshader');
+app.commandLine.appendSwitch('disable-features', 'Vulkan');
+
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36';
 
 function httpRequest(url, method, headers, body, timeoutMs) {
@@ -66,7 +72,7 @@ function createWindow() {
     cb({ redirectURL });
   });
 
-  win.loadFile(path.join(__dirname, 'app', 'index.html'));
+  win.loadFile(path.join(__dirname, 'index.html'));
 }
 
 ipcMain.handle('http', async (ev, url, opt) => {
